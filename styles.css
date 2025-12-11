@@ -1,0 +1,1423 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-family: 'Noto Sans';
+}
+
+body{
+    font-family: 'Noto Sans';
+    color: #fff;
+}
+
+header{
+    background-image: url(/assets/image/Fondo.png);
+    width: 100%;
+    height: 590px;
+}
+
+.flex-header{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.5);
+    height: 140px;
+}
+
+ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    text-decoration: none;
+}
+
+
+.logos{
+    margin: 60px;
+}
+
+.logo{
+    margin: 60px;
+}
+
+.hero{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 140px;
+    gap: 5px;
+}
+
+.overlay{
+    background: #4A555D;
+    margin-top: 10px;
+}
+
+.overlay p{
+    font-size: 28px;
+}
+
+.eazul{
+  color: #4AB1DD;
+}
+
+.azul{
+    color: #4BCAFF;
+    border: solid #4BCAFF 2px;  
+}
+
+.seccion-servicios{
+    background-color: #4BCAFF;
+    height: 300px;
+    padding: 80px 0;
+}
+
+.seccion-azul{
+    display: flex;
+    background-color: #4BCAFF;
+    width: 100%;
+    padding:75px;
+    justify-content: center;
+    gap: 50px;
+}
+
+
+.descripcion-coffe {
+    width: 210px;
+    font-size: 10px;
+    font-family:  'Noto Sans';
+    text-wrap: balance;
+}
+
+.contenido-portafolio {
+    padding: 50px 5%;
+    background-color: #fff;
+}
+
+.cabecera-portafolio {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 30px;
+}
+
+.cabecera-portafolio .titulo-seccion {
+    font-size: 20px;
+    font-weight: bold;
+    color: #555; 
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.nav-filtro {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-filtro {
+    background: none;
+    border: none;
+    color: #555; 
+    font-size: 12px;
+    font-weight: bold;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.titulo-seccion{
+    border-bottom: 2px solid #515F67;
+    width: 45px;
+}
+
+
+.btn-filtro.activo {
+    color: #4BCAFF; 
+    border: 2px solid #4BCAFF;
+}
+
+.galeria-imagenes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 20px; 
+}
+
+.contenedor-img {
+    aspect-ratio: 1 / 1; 
+    background-color: #ccc; 
+    overflow: hidden; 
+    border: 1px solid #eee;
+}
+
+.imagen-portafolio {
+    width: 100%; 
+    height: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    display: block;
+}
+
+.item-galeria {
+    aspect-ratio: 1 / 1; 
+    background-color: #ccc; 
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(100%);
+    border: 1px solid #eee;
+}
+
+.item-galeria.item-gris-solido {
+    background-color: #a9a9a9; 
+    filter: none;
+}
+
+.seccion-gris{
+    background-color: #515F67;
+    width: 100%;
+    padding: 100px;
+    display: flex;
+    gap: 100px;
+}
+
+.default-titulo{
+    font-size: 30px;
+    color: #FFFFFF;
+}
+
+.default-linea{
+    border-bottom: 2px solid #FFFFFF;
+   width: 50px; 
+}
+
+.default-descripcion{
+    font-size: 14px;
+    color: #FFFFFF;
+    width: 500px;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+.default-descripcion2{
+    font-size: 14px;
+    color: #FFFFFF;
+    width: 460px;
+    margin-bottom: 30px;
+}
+
+.default-button{
+    background-color: transparent;
+    font-size: 16px;
+    color: #353F46;
+    border: 2px solid #353F46;
+    height: 40px;
+    width: 100px;      
+}
+
+.contenido-twitter{
+    background-color: #4BCAFF;
+    padding: 75px;
+    display: flex;
+    gap: 50px;
+    width: 100%;
+ }
+
+ .twitter-titulo{
+    font-size: 30px;
+    color: #FFFFFF;
+    position: relative;
+    top: -25px;
+ }
+
+ .twitter-linea{
+  border-bottom: 2px solid #FFFFFF;
+  width: 50px;
+  position: relative;
+  top: -25px;
+ }
+
+ .twitter-descripcion{
+    width: 100%;
+    font-size: 24px;
+    color: #FFFFFF;
+ }
+
+ .twitter-descripcion2{
+    font-size: 24px;
+    color: #FFFFFF;
+ }
+
+ .descripcion3{
+    font-size: 24px;
+    color: #FFFFFF;
+    font-weight: bold;
+ }
+
+#twitter{
+    font-weight: bold;
+}
+
+.section-iconos{
+    width: 100%;
+    background-image: url(/assets/image/bg_whoIs.png);
+    background-position: center, bottom; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 100px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat( 3, 1fr);
+    column-gap: 20px;
+    row-gap: 10px;
+}
+
+.titulo-iconos h2{
+    font-size: 34px;
+    font-weight: lighter;   
+}
+
+.cal{
+    width: 40px;
+    border: solid 1px #fff;
+}
+
+.texto-iconos{
+    width: 550px;
+    margin-top: 20px;
+}
+
+.texto-iconos p{
+    font-size: 14px;
+    font-weight: 200;
+}
+
+.it2{
+    grid-row: 2/3;
+    grid-column: 1/2;
+}
+
+
+.it3{
+    grid-row: 3/4;
+    grid-column: 1/2;
+}
+
+.it4{
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+.it5{
+    display: flex;
+    gap: 50px;
+    grid-column: 2/3;
+    grid-row: 3/4;
+
+}
+
+.testimonios {
+  padding: 60px 80px;
+  background: #ffffff;
+  color: #515F67;
+  display: flex;
+ padding-left: 200px;
+}
+
+.testimonio-texto h2 {
+  margin-bottom: 15px;
+  letter-spacing: 2px;
+}
+
+.comillas{
+    margin-top: -30px;
+}
+
+.comillas img{
+    width: 80px;
+     
+}
+
+.linea-testimonios{
+border-bottom: 2px solid #000000;
+  width: 50px;
+  position: relative;
+  top: -15px;
+}
+
+.texto-macaroon{
+    font-size: 20px;
+    width: 900px;
+    font-weight: lighter;
+    line-height: 30px;
+}
+
+.testimonio-texto .autor {
+  margin-top: 15px;
+  color: #58a6ff;
+}
+
+
+.contact-grid{
+    width: 100%;
+    height: 550px;
+    background-image: url(./assets/image/bg_contact.png);
+    display: grid;
+    grid-template-columns: repeat(2, 450px);
+    grid-template-rows: 1fr 1fr 1fr auto 200px;
+    padding-top: 10px;
+    padding-left: 190px;
+    box-sizing: border-box;
+    row-gap: 10px;
+}
+
+.title-contact h2{
+    font-size: 36px;
+    font-weight: lighter;
+}
+
+.adidas{
+    width: 30px;
+    border: solid 1px #fff;
+}
+
+.name{
+    width: 310px;
+    background: transparent;
+    border: solid 2px #ffff;
+    height: 40px;
+}
+
+.message{
+  width: 900px;
+  background: transparent;
+  border: solid 2px #ffff;
+  height: 150px;
+
+}
+
+.footer-text{
+    display: flex;
+    justify-content: center;
+    gap:900px;
+}
+
+
+.button-formulario{
+    background-color: #4BCAFF;
+    color: #FFFFFF;
+    font-size: 12px;
+    border: none;
+    width: 300px;
+    height: 45px;
+    font-weight: bold;
+}
+
+.f7{
+    margin-top: 30px;
+}
+
+
+.texto-lorem{
+    width: 600px;
+}
+
+.texto-lorem p{
+    font-size: 12px;
+}
+
+
+.texto-loremw{
+    width: 400px;
+}
+
+.texto-loremw p{
+    font-size: 12px;
+}
+
+.f2{
+    grid-column: 1/2;
+}
+
+.f3{
+    grid-column: 1/2;
+    grid-row: 3/4;
+}
+
+.f4{
+    grid-column: 1/3;
+    grid-row: 4/5;
+}
+
+.footer {
+  background: #353F47;
+  padding: 40px 0;
+ 
+}
+
+
+.links-footer a {
+  text-decoration: none;
+  all: unset;
+  font-size: 9px;
+  border-right: solid 2px #515F67;
+  color: #515F67;
+  font-weight: bold;
+  padding: 2px;
+}
+
+.copy p {
+  font-size: 12px;
+  color: #515F67;
+}
+
+@media (max-width: 480px) {
+
+    header{
+        height: auto;
+    }
+
+    .flex-header{
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+        gap: 10px;
+    }
+
+    ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero{
+        margin-top: 40px;
+        padding: 20px;
+    }
+
+    .seccion-azul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 70px 30px;
+        gap: 60px;
+    }
+
+    .descripcion-coffe {
+        width: 80%;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .seccion-azul h2 {
+        text-align: center;
+        width: 100%;
+    }
+
+    .seccion-azul img {
+        display: block;
+        margin: 0 auto;
+}
+
+
+    .cabecera-portafolio{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+    }
+
+    .galeria-imagenes{
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .seccion-gris{
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+
+    .default-descripcion,
+    .default-descripcion2{
+        width: 100%;
+    }
+
+    .contenido-twitter{
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .twitter-linea{
+        border-bottom: 2px solid #FFFFFF;
+        width: 50px;
+        position: relative;
+        top: -25px;
+        margin-left: 160px;
+    }
+
+    .linea-testimonios{
+        border-bottom: 1px solid #000000;
+        width: 50px;
+        position: relative;
+        top: -15px;
+        margin-left: 109px;
+    }
+
+    .twitter-img{
+        margin-left: 100px;
+    }
+
+   .section-iconos{
+        padding: 60px 40px;
+        grid-template-columns: 1fr 1fr; 
+        grid-template-rows: auto auto auto;
+        column-gap: 30px;
+        row-gap: 25px;
+        overflow: hidden; 
+    }
+
+    .texto-iconos{
+        width: 100%;
+    }
+
+    .texto-iconos p{
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .titulo-iconos h2{
+        font-size: 30px;
+    }
+
+    .cal{
+        width: 35px;
+    }
+
+    .it5{
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;   
+        justify-content: flex-start;
+    }
+
+    .it2, .it3, .it4{
+        width: 100%;
+    }
+
+    .testimonios{
+        padding: 40px 20px;
+        flex-direction: column;
+    }
+
+    .texto-macaroon{
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .contact-grid{
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        padding: 10px;
+        row-gap: 5px;
+    }
+
+    .name,
+    .message{
+        width: 50%;
+    }
+
+    .message{
+        height: 120px;
+    }
+
+    .footer-text{
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .texto-lorem,
+    .texto-loremw{
+        width: 100%;
+    }
+
+    .message{
+        width: 100%;
+    }
+
+    .testimonio-texto .autor {
+        margin-top: 15px;
+        margin-left: 100px;
+        color: #58a6ff;
+    }
+
+    .name{
+        width: 100%;
+    }
+
+    .button-formulario{
+        width: 190%;
+    }
+
+    img, video {
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+
+    .flex-header { 
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 20px; 
+    text-align: center; 
+    }
+
+    .flex-header ul {
+   flex-direction: column; 
+    gap: 3px;
+    } 
+
+    .flex-header li {
+     width: 100%;
+     text-align: center; } 
+
+    ul{ gap: 15px; 
+    }
+
+    .hero{
+        padding: 30px;
+        text-align: center;
+    }
+ 
+    .seccion-azul {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 70px 30px;
+        gap: 60px;
+    }
+
+    .descripcion-coffe {
+        width: 80%;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .seccion-azul h2 {
+        text-align: center;
+        width: 100%;
+    }
+
+    .seccion-azul img {
+        display: block;
+        margin: 0 auto;
+}
+
+    .servicio img {
+        width: 110px;
+        margin-bottom: 15px;
+    }
+
+    .descripcion-coffe{
+        width: 90%;
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .cabecera-portafolio{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .galeria-imagenes{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .seccion-gris{
+        flex-direction: column;
+        gap: 40px;
+        padding: 40px 30px;
+    }
+
+    .default-descripcion,
+    .default-descripcion2{
+        width: 100%;
+    }
+
+    .contenido-twitter{
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .twitter-linea{
+        border-bottom: 2px solid #FFFFFF;
+        width: 50px;
+        position: relative;
+        top: -25px;
+        margin-left: 160px;
+    }
+
+    .linea-testimonios{
+        border-bottom: 1px solid #000000;
+        width: 50px;
+        position: relative;
+        top: -15px;
+        margin-left: 109px;
+    }
+
+    .twitter-img{
+        margin: 0 auto;
+        width: 120px;
+    }
+
+   .section-iconos{
+        padding: 60px 40px;
+        grid-template-columns: 1fr 1fr; 
+        grid-template-rows: auto auto auto;
+        column-gap: 30px;
+        row-gap: 25px;
+        overflow: hidden; 
+    }
+
+    .texto-iconos{
+        width: 100%;
+    }
+
+    .texto-iconos p{
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .titulo-iconos h2{
+        font-size: 30px;
+    }
+
+    .cal{
+        width: 35px;
+    }
+
+    .it5{
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;  
+        justify-content: flex-start;
+    }
+
+    .it2, .it3, .it4{
+        width: 100%;
+    }
+
+    .testimonios{
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 30px;
+    }
+
+    .texto-macaroon{
+        width: 100%;
+        font-size: 18px;
+    }
+
+    .testimonio-texto .autor {
+        margin-top: 15px;
+        color: #58a6ff;
+        text-align: center;
+    }
+
+    .contact-grid{
+        grid-template-columns: 1fr;
+        padding: 20px;
+        gap: 1px;
+    }
+
+    .name,
+    .message{
+        width: 100%;
+    }
+
+    .message{
+        height: 140px;
+    }
+
+    .footer-text{
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .texto-lorem,
+    .texto-loremw{
+        width: 100%;
+    }
+
+    .button-formulario{
+        width: 190%;
+    }
+
+    img, video{
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+
+@media (min-width: 769px) and (max-width: 920px) {
+
+   .flex-header { 
+    flex-direction: column;
+    align-items:
+    center; gap: 15px;
+    padding: 20px; 
+    text-align: center; 
+    }
+
+    .flex-header ul {
+   flex-direction: column; 
+    gap: 3px;
+    } 
+
+    .flex-header li {
+     width: 100%;
+     text-align: center; } 
+
+    .flex-header{ 
+    flex-direction: row; 
+    gap: 20px; 
+    } 
+    
+    ul{ gap: 15px; 
+    }
+
+    .hero {
+        padding: 60px 40px;
+        text-align: center;
+    }
+
+    .seccion-azul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+        gap: 50px;
+        padding: 60px 60px;
+    }
+
+    .servicio {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servicio img {
+        width: 110px;
+        margin-bottom: 15px;
+    }
+
+    .titulo-coffe {
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .descripcion-coffe {
+        width: 80%;
+        font-size: 15px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+
+    .servicio {
+        width: 45%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .linea-testimonios{
+        border-bottom: 1px solid #000000;
+        width: 50px;
+        position: relative;
+        top: -15px;
+        margin-left: 250px;
+    }
+
+    .servicio img {
+        width: 90px;
+        height: auto;
+        margin-bottom: 15px; 
+    }
+
+    .titulo-coffe {
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .descripcion-coffe {
+        width: 90%;
+        font-size: 14px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .cabecera-portafolio {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 40px;
+    }
+
+    .galeria-imagenes {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .seccion-gris {
+        flex-direction: column;
+        padding: 50px 40px;
+        gap: 40px;
+    }
+
+    .default-descripcion,
+    .default-descripcion2 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .contenido-twitter {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 30px;
+        gap: 20px;
+    }
+     
+    .twitter-img {
+        width: 150px;
+        margin: 0 auto;
+    }
+
+    .twitter-linea {
+        border-bottom: 2px solid #FFFFFF;
+        width: 50px;
+        position: relative;
+        top: -25px;
+        margin-left: 295px;
+    }
+
+    .section-iconos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+        padding: 40px 40px;
+    }
+
+    .texto-iconos {
+        width: 100%;
+    }
+    
+    .default-button{
+        margin-left: 41%;
+    }
+    .testimonios {
+        flex-direction: column;
+        padding: 50px 40px;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .texto-macaroon {
+        font-size: 18px;
+        width: 90%;
+        margin: auto;
+    }
+
+    .testimonio-texto .autor {
+        color: #58a6ff;
+        text-align: center;
+        margin-top: 15px;
+    }
+
+   .contact-grid{
+        width: 100%;
+        padding-left: 40px;
+        padding-right: 40px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto auto auto;
+        height: auto;
+        row-gap: 20px;
+    }
+
+    .title-contact h2{
+        font-size: 28px;
+    }
+
+    .name{
+        width: 100%;
+    }
+
+    .message{
+        width: 100%;
+        height: 130px;
+    }
+
+    .texto-lorem,
+    .texto-loremw{
+        width: 100%;
+    }
+
+    .texto-lorem p,
+    .texto-loremw p{
+        font-size: 12px;
+    }
+
+    .button-formulario{
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .footer-text{
+        justify-content: space-between;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .f2, .f3{
+        grid-column: 1 / 3;
+    }
+
+    .f4{
+        grid-column: 1 / 3;
+    }
+}
+    .footer-text {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 40px;
+    }
+
+    .texto-lorem,
+    .texto-loremw {
+        width: 45%;
+    }
+
+
+@media (min-width: 921px) and (max-width: 1279px) {
+
+    .flex-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 25px 40px;
+        gap: 20px;
+    }
+
+    .flex-header ul {
+        display: flex;
+        gap: 25px;
+    }
+
+    .hero {
+        padding: 80px 60px;
+        text-align: center;
+    }
+
+    .seccion-azul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        text-align: center;
+        gap: 50px;
+        padding: 60px 60px;
+    }
+
+    .servicio {
+        width: 30%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .servicio img {
+        width: 110px;
+        margin-bottom: 15px;
+    }
+
+    .titulo-coffe {
+        font-size: 20px;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .descripcion-coffe {
+        width: 80%;
+        font-size: 15px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .cabecera-portafolio {
+        display: flex;
+        justify-content: space-between;
+        padding: 0 60px;
+        margin-bottom: 30px;
+    }
+
+    .galeria-imagenes {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 0 60px;
+    }
+
+   .seccion-gris{
+        padding: 60px 40px;
+        display: flex;
+        flex-direction: column; 
+        gap: 40px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .default-titulo{
+        font-size: 26px;
+    }
+
+    .default-linea{
+        width: 45px;
+    }
+
+    .default-descripcion,
+    .default-descripcion2{
+        width: 100%;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .seccion-gris video,
+    .video-section, 
+    .default-video{
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .default-button{
+        width: 160px;
+        height: 40px;
+        font-size: 14px;
+}
+
+
+    .contenido-twitter {
+        display: flex;
+        justify-content: space-between;
+        padding: 60px;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .twitter-img {
+        width: 180px;
+    }
+
+    .section-iconos{
+        padding: 60px 40px;
+        grid-template-columns: 1fr 1fr; 
+        grid-template-rows: auto auto auto;
+        column-gap: 30px;
+        row-gap: 25px;
+        overflow: hidden; 
+    }
+
+    .texto-iconos{
+        width: 100%;
+    }
+
+    .texto-iconos p{
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .titulo-iconos h2{
+        font-size: 30px;
+    }
+
+    .cal{
+        width: 35px;
+    }
+
+    .it5{
+        display: flex;
+        gap: 25px;
+        flex-wrap: wrap;   
+        justify-content: flex-start;
+    }
+
+    .it2, .it3, .it4{
+        width: 100%;
+    }
+
+    .testimonios {
+        display: flex;
+        justify-content: center;
+        padding: 60px 40px;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .texto-macaroon {
+        width: 80%;
+        margin: auto;
+        font-size: 20px;
+    }
+
+    .linea-testimonios{
+        border-bottom: 1px solid #000000;
+        width: 50px;
+        position: relative;
+        top: -15px;
+        margin-left: 260px;
+    }
+
+   .contact-grid{
+        width: 100%;
+        padding-left: 40px;
+        padding-right: 40px;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto auto auto auto;
+        height: auto;
+        row-gap: 20px;
+    }
+
+    .title-contact h2{
+        font-size: 28px;
+    }
+
+    .name{
+        width: 100%;
+    }
+
+    .message{
+        width: 100%;
+        height: 130px;
+    }
+
+    .texto-lorem,
+    .texto-loremw{
+        width: 100%;
+    }
+    .texto-lorem p,
+    .texto-loremw p{
+        font-size: 12px;
+    }
+
+    .button-formulario{
+        width: 100%;
+        margin-top: 5px;
+        }
+
+    .footer-text{
+        justify-content: space-between;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .f2, .f3{
+        grid-column: 1 / 3;
+    }
+
+    .f4{
+        grid-column: 1 / 3;
+    }
+}
+
+    .footer-text {
+        display: flex;
+        justify-content: space-between;
+        padding: 60px;
+        gap: 40px;
+    }
+
+    .texto-lorem,
+    .texto-loremw {
+        width: 45%;
+        font-size: 14px;
+    }
+
+
+
+@media (max-width: 1280px){
+
+    .seccion-gris{
+        width: 100%;
+        padding: 70px 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        box-sizing: border-box;
+    }
+
+    .seccion-gris .col-izq{
+        width: 45%;
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .seccion-gris .col-der{
+        width: 50%;
+    }
+
+    .seccion-gris .col-der video,
+    .seccion-gris .col-der img{
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    section,
+    article,
+    div{
+        max-width: 100%;
+        overflow: hidden;
+        box-sizing: border-box;
+    }
+}
+
+.hero {
+  width: 100%;
+  height: 100px; 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; 
+  align-items: center;
+  position: relative;
+  padding: 0;
+}
+
+.hero h1,
+.hero h2 {
+  text-align: center;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  margin: 5px 0;
+  padding: 8px 20px;
+}
